@@ -12,6 +12,8 @@ function assertGateShape(text: string): void {
   if (chars < 1 || chars > 160) throw new Error(`entry must be 1-160 chars, got ${chars}`);
   if (text.includes("\n") || text.includes("\r")) throw new Error("entry must be one line");
   if (text.trim().length === 0) throw new Error("entry must not be only whitespace");
+  if (!text.includes("$49,640")) throw new Error("entry must keep its exact number");
+  if (!text.includes("Dec 18")) throw new Error("entry must keep its Friday date");
 }
 
 function main(): void {
