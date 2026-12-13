@@ -2,6 +2,9 @@ import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 // One exact number, one concrete reason: the whole entry is this line.
+// Spot was about $47,680 on 13 Dec after a roughly 29% monthly washout,
+// so the call is a squeeze toward the round $50k level into expiry,
+// not a fresh breakout claim.
 const LINE = "BTC $49,640 next Friday, Dec 18: after a 29% monthly washout to $47.7k, short covering into quarterly expiry squeezes price toward $50k resistance.";
 
 function assertGateShape(text: string): void {
