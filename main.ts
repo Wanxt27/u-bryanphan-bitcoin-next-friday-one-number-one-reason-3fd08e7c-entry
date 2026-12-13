@@ -2,7 +2,7 @@ import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 // One exact number, one concrete reason: the whole entry is this line.
-const LINE = "BTC $49,500 next Friday: oversold bounce after a steep monthly drop.";
+const LINE = "BTC $49,640 next Friday, Dec 18: after a 29% monthly washout to $47.7k, short covering into quarterly expiry squeezes price toward $50k resistance.";
 
 function assertGateShape(text: string): void {
   const chars = [...text].length;
